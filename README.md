@@ -27,12 +27,13 @@
 - Zertifiziert nach DIN EN ISO 9001 und DIN EN ISO 14001
 - Kundendaten bleiben im Haus – keine Cloud, keine externe KI
 
-## Kennzahlen, Oberflächen und Weg in die Serie (Stand 27.11.2026)
+## Kennzahlen, Oberflächen und Weg in die Serie (Stand 28.11.2026)
 
 - **Kennzahlen:** seit 2003, über 12.000 Projekte, über 500 Kunden, davon rund 150 Stammkunden
 - **Im eigenen Haus:** Wärmebehandlung T6/T64/T7, Sandstrahlen, Röntgen, Spektralanalyse, Zug- und Härteprüfung; Zugproben angepasst an Kundenbedingungen oder direkt am Bauteil mitgegossen
 - **Oberflächen:** Beschichten, Lackieren und Eloxieren seit rund 20 Jahren über feste Partner in Heidenau – fertig geliefert oder auf Wunsch direkter Kontakt zum Partner
 - **Weg in die Serie:** Werkzeugbau und Großserien im Druck- und Spritzguss über langjährige Partner; SMP übergibt Prototyp und Erkenntnisse direkt oder vermittelt den Kontakt
+- **Vom Prototyp zur Kleinserie:** Formen- und Vorrichtungsbau im eigenen Haus, standardisiert und in die Prozesskette eingebunden; Erowa-Nullpunktspannsystem mit 130 Paletten; Automation an Mill P 500 und Mill P 800, je Bestellung um beliebig viele Aufspannungen erweiterbar – Aufspannungen bleiben maximal reproduzierbar bei geringen Rüstkosten
 - **Häufige Fragen, Kundenstimmen, Anfrage-Checkliste:** https://smp-prototypen.de/unternehmen/faq/ (EN: https://smp-prototypen.de/en/faq/)
 
 *English:* Since 2003, 12,000+ projects, 500+ customers (about 150 regular customers). Sand blasting in-house; coating, painting and anodising via long-standing partners in Heidenau. Tooling and large series via long-standing partners with direct handover of prototype and findings.
