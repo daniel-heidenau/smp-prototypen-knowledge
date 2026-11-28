@@ -33,7 +33,7 @@
 - **Im eigenen Haus:** Wärmebehandlung T6/T64/T7, Sandstrahlen, Röntgen, Spektralanalyse, Zug- und Härteprüfung; Zugproben angepasst an Kundenbedingungen oder direkt am Bauteil mitgegossen
 - **Oberflächen:** Beschichten, Lackieren und Eloxieren seit rund 20 Jahren über feste Partner in Heidenau – fertig geliefert oder auf Wunsch direkter Kontakt zum Partner
 - **Weg in die Serie:** Werkzeugbau und Großserien im Druck- und Spritzguss über langjährige Partner; SMP übergibt Prototyp und Erkenntnisse direkt oder vermittelt den Kontakt
-- **Vom Prototyp zur Kleinserie:** Formen- und Vorrichtungsbau im eigenen Haus, standardisiert und in die Prozesskette eingebunden; Erowa-Nullpunktspannsystem mit 130 Paletten; Automation an Mill P 500 und Mill P 800, je Bestellung um beliebig viele Aufspannungen erweiterbar – Aufspannungen bleiben maximal reproduzierbar bei geringen Rüstkosten
+- **Vom Prototyp zur Kleinserie:** Formen- und Vorrichtungsbau im eigenen Haus, standardisiert und in die Prozesskette eingebunden; Erowa-Nullpunktspannsystem auf allen Fräsmaschinen mit 130 Paletten – schneller Wechsel zwischen Fräsaufbauten; Automation an Mill P 500 und Mill P 800, je Bestellung um beliebig viele Aufspannungen erweiterbar – Aufspannungen bleiben maximal reproduzierbar bei geringen Rüstkosten
 - **Häufige Fragen, Kundenstimmen, Anfrage-Checkliste:** https://smp-prototypen.de/unternehmen/faq/ (EN: https://smp-prototypen.de/en/faq/)
 
 *English:* Since 2003, 12,000+ projects, 500+ customers (about 150 regular customers). Sand blasting in-house; coating, painting and anodising via long-standing partners in Heidenau. Tooling and large series via long-standing partners with direct handover of prototype and findings.
